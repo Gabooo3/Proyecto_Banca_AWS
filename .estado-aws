@@ -1,0 +1,8 @@
+REGION=us-east-1
+INSTANCE_ID=i-0457a937b05c4e738
+ALLOC_ID=eipalloc-04cc0b268517a17fc
+BUCKET=banquito-front-471112730579
+FRONT_URL=http://banquito-front-471112730579.s3-website-us-east-1.amazonaws.com
+ELASTIC_IP=3.223.230.10
+SG_ID=sg-0bf276a41fed44c56
+KEY_FILE=/home/pape/Desktop/Proyecto_Banca_AWS/banquito-key.pem
